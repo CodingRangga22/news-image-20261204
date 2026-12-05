@@ -1,0 +1,1292 @@
+{
+  "edition_date": "2026-12-04",
+  "masthead": "FRIDAY 4 DECEMBER 2026",
+  "build_note": "Third-checker edition, 5 Dec 2026: 18 stories (1 lead + 8 tier-2 + 9 tier-3). Third checker pass (Claude thread): ALL 18 KEEP, no panel removed. Three mandatory fixes applied: footer DATE CHECK reworded to 'reported on Friday 4 December 2026, local time at each event location' (the old 'verified / local date confirmed' wording was overblown, since several stories are 4 Dec announcements about earlier events); Japan label now names Japan; Macron label now says the envoys were called in. Lagarde label softened to 'picked'. Anchor rule stated honestly: CLEAR means the story's 4 Dec anchor (the event itself, or its first official announcement where the event predates 4 Dec - Sarov blast announced 4 Dec, Japan ruling announced by lawyers 4 Dec, Papua toll announced 4 Dec, Hormuz strikes announced 4 Dec, Macron attendance 4 Dec) has local date 4 Dec; event_local_datetime records that anchor. Index rows vertically centred so the two columns stay aligned when a row wraps. V2 phase 1 (5 Dec 2026): 17 candidate index stories added at the same verification standard (35 stories total: 1 lead + 8 tier-2 + 26 tier-3), pending the checker pass; rejected candidates are recorded under rejected_candidates with their reasons. entry.png has NOT been regenerated for V2 yet. The phase-1 set was then reworked around the user's own list of 50 candidates: the final 17 new stories all come from that list after re-verification to the same standard and deduplication against the locked 18 (seven of his items were the locked stories themselves); the earlier self-found candidates were held back as verified reserves, and only tunisia-boat, which is also on his list, was kept. The booming-priority rule (user, 5 Dec 17:38) was then applied: pakistan-polio and bertrand-cyclone, both verified CLEAR but single-agency bulletins rather than headline news, were de-selected to the reserve list, cdc-uninsured (user list #5) and duterte-testifies came in, and the 17 new index stories are ordered by how widely they were covered on 4 Dec. V2 phase 2 (5 Dec 2026): the checker pass on the 17 new stories returned ALL KEEP with mandatory corrections, applied here: six labels reworded (woolworths-breach, nizhny-drones, uzbekistan-party, colombia-arrests, germany-artifacts, bolton-sentencing); the Woolworths 'detected Thursday night' claim deleted everywhere (the CEO said the company only learned of the incident on Friday morning); the unverified '49th day' and '11-hour' details removed from duterte-testifies; cdc-uninsured verified against the official CDC NHIS Early Release page, which dates the report 12/04/2026, so it stays and the CDC page was added as its primary source; f16-hormuz and netanyahu-inquiry swapped index positions so f16-hormuz sits far from hormuz-mines, and nizhny-drones sits far from the Sarov lead. Layout rebalanced for the expanded edition (masthead and footer slimmed, gaps tightened, tier-2 cards compacted, index set at 16px); at 35 stories the build still overflowed by 50px and at 32 by 10px with every block at its floor, so under the user's trimming ladder the five least widely covered new stories (hawks-76ers, aceh-gam, colombia-arrests, germany-artifacts, korea-exports) were cut and are recorded under rejected_candidates. Final edition: 30 stories (1 lead + 8 tier-2 + 21 tier-3) from 10 regions. V4 expansion and polish (5 Dec 2026, user decision 18:21 WIB: 40 stories, folder work approved): the five layout trims (korea-exports, germany-artifacts, colombia-arrests, aceh-gam, hawks-76ers - all validator-CLEAR and checker KEEP) are restored as index stories, and the five verified reserves join them: sharif-offer, solidigm, japan-rice and pakistan-polio and bertrand-cyclone. The three reserves whose phase-1 records survived only in summary form (sharif-offer, solidigm, japan-rice) were re-verified from their sources on 5 Dec to the same standard (Reuters and The News for Sharif's ECO-summit offer in Tehran; Reuters and its WDSM copy for the Solidigm withdrawal, with the 3 Dec county notification and the 4 Dec public disclosure stated openly in first_reported; Kyodo and the Jiji report for the rice-reserve plan), and the two reserves with full records (pakistan-polio, bertrand-cyclone) were re-checked against their sources the same day. The five reserves have NOT had the Claude checker pass; their checker package is checker-package-v3.md and the top level sends it tonight. Index order: the 21 V2-final lines keep their order, then the restored trims in their phase-1 booming order, then the reserves by coverage (wire-led first, single-agency bulletins last); f16-hormuz stays far from hormuz-mines and nizhny-drones far from the Sarov lead. Final edition: 40 stories (1 lead + 8 tier-2 + 31 tier-3) from 12 regions. V5 (5 Dec 2026, user orders 18:46-18:52 WIB): expansion to 45 stories - bendigo-ophir (the remaining verified phase-1 reserve, re-verified from RNZ and Newswire NZ on 5 Dec) plus four fresh wire-verified index stories researched to the full standard on 5 Dec (spurs-mavericks, brazil-trade, mozambique-debt, fao-pakistan); none of the rejected_candidates was revivable, every recorded rejection being a date or duplication ruling. Checker package v4 prepared for these five; their Claude pass is pending. Typeface switched to Liberation Serif (Times New Roman metrics; Times itself is not installed on this machine); tier-2 headlines capped at two lines at 16px; footer block widened to 90px; a visible frame added to every image. V13 (5 Dec 2026, user order 21:04 WIB): four wording fixes from an external design critique the user approved; no geometry or typeface change. The Sarov card headline now reads 'Blast at Sarov nuclear site kills 5' (the old 'Sarov nuclear blast kills 5' wording beside the fireball art could be misread as a nuclear explosion; the record is a blast AT the nuclear site, industrial safety). The Hormuz headline now reads 'Guards claim 3 tankers mined' (the colon attribution in 'Guards: 3 tankers mined' was too easy to miss). The Papua support now leads with the reconciled toll (62 across Papua; 39 in Wamena) so the two figures cannot be read as contradicting each other. The Japan support ending is completed to 'a first in Japan'. V16 (5 Dec 2026, user order 21:45 WIB: 'V16 penuh, tukar 2 kartu'): the full external-critique package. Two card swaps for the criterion-2 regional balance: pakistan-polio takes the No. 12 card slot and colombia-arrests the No. 14 slot, each with a code-drawn flat illustration (draw-cards-v16.py) audited against its record; falcon9-launch and us-stocks move into the index at the vacated slots (No. 39 and No. 33). The new card headlines are compressed from the records under the standing protocol. papua-riots-toll's region becomes Southeast Asia (Wamena is in Indonesia, consistent with Aceh and Pasay in the edition's counts): Asia-Pacific 2 to 1, Southeast Asia 2 to 3, still 45 stories in 12 regions. Card location tags now name the place (PLACE - REGION), the map renders at true 2:1 with the region counts as mini bars under it, the masthead regions line is retired into those bars, the stat numbers grow into the freed space, and the footer check line loses its 'DATE CHECK:' label. V17 (5 Dec 2026, user order 22:17 WIB: 'Ya, jalankan V17'): the Claude checker pass on the ten V4/V5 stories (delivered 22:13 WIB) returns 8 KEEP and 2 REMOVE. sharif-offer (index No. 36) is removed as a duplicate of the ECO summit speech and mozambique-debt (index No. 43) is removed because its anchor failed (the ministry statement was already public 3 Dec, Bloomberg 3 Dec 18:33 UTC; the 4 Dec Reuters item was a repeat); both records are preserved under removed_stories with their reasons. The edition is 43 stories. Label corrections for KEEP stories: solidigm becomes 'Solidigm drops $45B New York NAND plant plan, sources say' (the old 'cancels' was too strong; the record is a Reuters sources report of a dropped plan), japan-rice becomes 'Japan plans to shorten rice reserve storage to about 3 years' (the record: a ministry plan to shorten from about five years to about three), and brazil-trade drops its ', up 33%' (the checker flagged the 33 percent; Rio Times calculates about 31 percent). fao-pakistan keeps 'FAO includes Pakistan in 2027 emergency appeal': the checker's proposed $2.99B / 80M label is not adopted because neither figure appears in the story's record (only the $490M Asia-Pacific regional breakdown does). sarov-blast's region becomes Europe (Sarov is in European Russia): Eurasia disappears and the edition has 11 regions, Europe 6 to 7, Africa 3 to 2, South Asia 3 to 2, all counts summing to 43. The index is re-derived at 25 entries (No. 19-43, columns 13/12) with raised tracking (see compose.py V17 note; bendigo-ophir alone wraps to two lines by the user's permission).",
+  "flagged": [],
+  "stories": [
+    {
+      "id": "sarov-blast",
+      "tier": 1,
+      "label": "Blast at Sarov nuclear site kills 5",
+      "region": "Europe",
+      "event_location": "Sarov, Nizhny Novgorod Oblast, Russia",
+      "event_timezone": "Europe/Moscow",
+      "event_local_datetime": "2026-12-04T09:01:00+03:00",
+      "event_utc_datetime": "2026-12-04T06:01:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 54.93,
+      "lon": 43.32,
+      "image": "assets/img-sarov-blast.png",
+      "first_reported": "A powder charge self-detonated at a conventional-munitions facility of the Sarov nuclear research centre on Thursday evening 3 Dec; Russian officials announced on Friday 4 Dec that five staff were killed, radiation levels normal, no threat to the public. The centre first disclosed an abnormal situation at 09:01 Moscow time on 4 Dec; the death toll came hours later from the Emergencies Ministry. No link to a drone attack: officials told the IAEA it was industrial safety, unrelated to any external influence.",
+      "primary_basis": "First official disclosure 09:01 Moscow time 4 Dec (AP/USA Today/Reuters); blast Thursday evening 3 Dec; death toll officials-only (closed city).",
+      "sources": [
+        "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+        "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695",
+        "https://www.usatoday.com/story/news/world/2026/12/04/russian-nuclear-facility-explosion-what-to-know/93091344007/"
+      ],
+      "source_dates": {
+        "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/": "2026-12-04",
+        "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695": "2026-12-04",
+        "https://www.usatoday.com/story/news/world/2026/12/04/russian-nuclear-facility-explosion-what-to-know/93091344007/": "2026-12-04"
+      }
+    },
+    {
+      "id": "us-jobs",
+      "tier": 2,
+      "label": "US payrolls -6,000; jobless 4.0%",
+      "region": "North America",
+      "event_location": "Washington, DC, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T08:30:00-05:00",
+      "event_utc_datetime": "2026-12-04T13:30:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 38.9,
+      "lon": -77.04,
+      "image": "assets/img-us-jobs.png",
+      "first_reported": "The US Bureau of Labor Statistics reported on Friday 4 Dec that total nonfarm payroll employment changed by -6,000 in November, essentially unchanged, and the unemployment rate was 4.0 percent, down from 4.1 percent in October. Economists polled by Reuters had forecast +90,000.",
+      "primary_basis": "BLS Employment Situation November 2026, released 8:30 a.m. ET 4 Dec (primary).",
+      "sources": [
+        "https://www.bls.gov/news.release/empsit.toc.htm",
+        "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
+        "https://timesofoman.com/article/179939-us-job-growth-stalls-in-november-as-payrolls-decline-by-6000-unemployment-rate-holds-at-4"
+      ],
+      "source_dates": {
+        "https://www.bls.gov/news.release/empsit.toc.htm": "2026-12-04",
+        "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/": "2026-12-04",
+        "https://timesofoman.com/article/179939-us-job-growth-stalls-in-november-as-payrolls-decline-by-6000-unemployment-rate-holds-at-4": "2026-12-04"
+      }
+    },
+    {
+      "id": "yoon-drone-sentence",
+      "tier": 2,
+      "label": "Yoon sentence cut to 23 years",
+      "region": "East Asia",
+      "event_location": "Seoul, South Korea",
+      "event_timezone": "Asia/Seoul",
+      "event_local_datetime": "2026-12-04T16:03:00+09:00",
+      "event_utc_datetime": "2026-12-04T07:03:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 37.57,
+      "lon": 126.98,
+      "image": "assets/img-yoon-sentence.png",
+      "first_reported": "The Seoul High Court on Friday 4 Dec cut former president Yoon Suk Yeol's sentence in the North Korea drone case from 30 to 23 years, treating two upheld charges as one offence. Former defence minister Kim Yong-hyun was also cut from 30 to 23 years. This is the drone case only; Yoon has other cases, including a life sentence under appeal. 16:03 KST is the earliest publication time; the exact ruling hour was not stated.",
+      "primary_basis": "Seoul High Court ruling 4 Dec; Korea Herald 17:19 KST, AJP 16:03 KST, Reuters/Yonhap.",
+      "sources": [
+        "https://www.koreaherald.com/article/10959695",
+        "https://www.ajupress.com/view/20261204160017052",
+        "https://www.mix1069.com/2026/12/04/south-korea-court-reduces-yoons-jail-sentence-in-north-korea-drone-case-to-23-years-yonhap-reports/"
+      ],
+      "source_dates": {
+        "https://www.koreaherald.com/article/10959695": "2026-12-04",
+        "https://www.ajupress.com/view/20261204160017052": "2026-12-04",
+        "https://www.mix1069.com/2026/12/04/south-korea-court-reduces-yoons-jail-sentence-in-north-korea-drone-case-to-23-years-yonhap-reports/": "2026-12-04"
+      }
+    },
+    {
+      "id": "paris-shadow-fleet",
+      "tier": 2,
+      "label": "Paris talks target Russia's oil fleet",
+      "region": "Europe",
+      "event_location": "Paris, France",
+      "event_timezone": "Europe/Paris",
+      "event_local_datetime": "2026-12-04T10:00:00+01:00",
+      "event_utc_datetime": "2026-12-04T09:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 48.86,
+      "lon": 2.35,
+      "image": "assets/img-paris-shadow-fleet.png",
+      "first_reported": "France and the UK co-hosted a ministerial conference in Paris on Friday 4 Dec on stepping up action against Russia's oil-tanker shadow fleet, with about 40 countries attending. More boardings and inspections were discussed, not announced as agreed; a joint UK-France statement issued after the meeting recorded broad consensus to strengthen boarding, control and inspection operations. Talks were scheduled to start at 09:00 GMT.",
+      "primary_basis": "UK-France joint co-chairs statement (gov.uk, 15:26Z 4 Dec, primary); AP via military.com 4 Dec; RFI.",
+      "sources": [
+        "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
+        "https://www.military.com/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet",
+        "https://www.rfi.fr/en/france/20261204-france-hosts-european-summit-targeting-russia-s-shadow-fleet"
+      ],
+      "source_dates": {
+        "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions": "2026-12-04",
+        "https://www.military.com/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet": "2026-12-04",
+        "https://www.rfi.fr/en/france/20261204-france-hosts-european-summit-targeting-russia-s-shadow-fleet": "2026-12-04"
+      }
+    },
+    {
+      "id": "lebanon-protests",
+      "tier": 2,
+      "label": "Hezbollah backers rally",
+      "region": "Middle East",
+      "event_location": "Beirut and other cities, Lebanon",
+      "event_timezone": "Asia/Beirut",
+      "event_local_datetime": "2026-12-04T12:00:00+02:00",
+      "event_utc_datetime": "2026-12-04T10:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 33.89,
+      "lon": 35.5,
+      "image": "assets/img-lebanon-protests.png",
+      "first_reported": "Protesters gathered outside mosques across Lebanon after Friday noon prayers on 4 Dec, after Hezbollah called nationwide sit-ins against the cabinet's 1 Dec decision to refer 13 people accused of smuggling explosives for Hezbollah to court; the fourth consecutive day of demonstrations. These are Hezbollah supporters, not an anti-government movement in the generic sense.",
+      "primary_basis": "Reuters (opened directly), 4 Dec; Algemeiner (Reuters) 4 Dec; Ynetnews 06:44Z.",
+      "sources": [
+        "https://www.reuters.com/world/middle-east/anti-government-protesters-gather-across-lebanon-in-day-rage-called-by-hezbollah-2026-12-04/",
+        "https://www.algemeiner.com/2026/12/04/anti-government-protesters-gather-lebanon-day-rage-called-hezbollah/",
+        "https://www.ynetnews.com/article/sjmg8f11gx"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/middle-east/anti-government-protesters-gather-across-lebanon-in-day-rage-called-by-hezbollah-2026-12-04/": "2026-12-04",
+        "https://www.algemeiner.com/2026/12/04/anti-government-protesters-gather-lebanon-day-rage-called-hezbollah/": "2026-12-04",
+        "https://www.ynetnews.com/article/sjmg8f11gx": "2026-12-04"
+      }
+    },
+    {
+      "id": "eco-summit",
+      "tier": 2,
+      "label": "ECO summit in Tehran",
+      "region": "Middle East/Central Asia",
+      "event_location": "Tehran, Iran",
+      "event_timezone": "Asia/Tehran",
+      "event_local_datetime": "2026-12-04T10:00:00+03:30",
+      "event_utc_datetime": "2026-12-04T06:30:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 35.69,
+      "lon": 51.39,
+      "image": "assets/img-eco-summit.png",
+      "first_reported": "The 18th Economic Cooperation Organization summit, a two-day meeting in Tehran on 3-4 Dec, held its leaders' session on Friday 4 Dec amid war and a US naval blockade. Pezeshkian called for collective cooperation and Sharif addressed the summit, renewed his offer to host US-Iran talks in Islamabad, and held a bilateral meeting with Pezeshkian on the sidelines. The summit opened on Thursday 3 Dec, so the 4 Dec news is the second day, not the opening.",
+      "primary_basis": "Al Jazeera 4 Dec; The News 4 Dec (Sharif address + bilateral); Pajhwok 3 Dec (opening tomorrow).",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/4/regional-leaders-in-iran-eco-summit-amid-wars-us-blockade",
+        "https://www.thenews.pk/print/1452550-shehbaz-invites-us-iran-to-islamabad-for-talks",
+        "https://pajhwok.com/2026/12/03/eco-summit-set-to-open-in-tehran-tomorrow/"
+      ],
+      "source_dates": {
+        "https://www.aljazeera.com/news/2026/12/4/regional-leaders-in-iran-eco-summit-amid-wars-us-blockade": "2026-12-04",
+        "https://www.thenews.pk/print/1452550-shehbaz-invites-us-iran-to-islamabad-for-talks": "2026-12-04",
+        "https://pajhwok.com/2026/12/03/eco-summit-set-to-open-in-tehran-tomorrow/": "2026-12-03"
+      }
+    },
+    {
+      "id": "us-solar-tariffs",
+      "tier": 2,
+      "label": "15% solar tariff starts",
+      "region": "North America",
+      "event_location": "Washington, DC, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T00:01:00-05:00",
+      "event_utc_datetime": "2026-12-04T05:01:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 38.9,
+      "lon": -77.04,
+      "image": "assets/media-generation-solar-tariffs-lead-0-c18d08da-750c-4e3d-9424-88c33dbf91d9.png",
+      "first_reported": "Under Proclamation 11052 (FR Doc. 2026-16400, 91 FR 51975, signed 6 Aug 2026), a 15 percent additional duty on polysilicon ingots and derivatives took effect at 12:01 a.m. ET on Friday 4 Dec. Raw polysilicon has a $21/kg minimum price but is excluded from the 15 percent duty; the duty covers ingots, wafers, cells and modules, with price floors of $100/kg, $0.22/W and $0.38/W.",
+      "primary_basis": "Proclamation 11052, FR Doc. 2026-16400, 91 FR 51975 (govinfo PDF read in full, primary). Checker claim of doc 2026-15089 / signed 27 Aug is wrong.",
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf",
+        "https://www.pv-tech.org/us-section-232-solar-explainer/",
+        "https://now.solar/2026/12/04/how-americas-solar-industry-is-reacting-as-big-new-tariffs-set-in-canary-media/"
+      ],
+      "source_dates": {
+        "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf": "2026-08-11",
+        "https://www.pv-tech.org/us-section-232-solar-explainer/": "2026-12-02",
+        "https://now.solar/2026/12/04/how-americas-solar-industry-is-reacting-as-big-new-tariffs-set-in-canary-media/": "2026-12-04"
+      }
+    },
+    {
+      "id": "nsw-logging",
+      "tier": 2,
+      "label": "NSW logging ends 2030",
+      "region": "Oceania",
+      "event_location": "Sydney, New South Wales, Australia",
+      "event_timezone": "Australia/Sydney",
+      "event_local_datetime": "2026-12-04T05:00:00+11:00",
+      "event_utc_datetime": "2026-12-03T18:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": -33.87,
+      "lon": 151.21,
+      "image": "assets/media-generation-nsw-forest-card-0-01f958dc-fb75-41c5-bdd6-aff6a46aa85c.png",
+      "first_reported": "SMH, 5:00am AEDT 4 Dec; rilis resmi NSW tanggal 4 Des, jam tidak dinyatakan. The NSW Government announced on 4 Dec it will phase out public native forest logging by July 2030, with a $310 million transition package; the final end depends on successful registration of carbon projects, logging on private land is not covered, and ministers say over 1.5 million hectares of native forest will be protected. The government expects 800 to 1,000 jobs lost.",
+      "primary_basis": "NSW Government ministerial release (primary), 4 Dec; SMH 4 Dec; ABC 4 Dec.",
+      "sources": [
+        "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry",
+        "https://www.abc.net.au/news/2026-12-04/nsw-native-forest-logging-to-end-by-2030/106088676",
+        "https://www.smh.com.au/politics/nsw/native-forest-logging-to-end-by-2030-under-310m-plan-20261204-p5ng2x.html"
+      ],
+      "source_dates": {
+        "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry": "2026-12-04",
+        "https://www.abc.net.au/news/2026-12-04/nsw-native-forest-logging-to-end-by-2030/106088676": "2026-12-04",
+        "https://www.smh.com.au/politics/nsw/native-forest-logging-to-end-by-2030-under-310m-plan-20261204-p5ng2x.html": "2026-12-04"
+      }
+    },
+    {
+      "id": "japan-marriage",
+      "tier": 2,
+      "label": "Gay marriage recognised",
+      "region": "East Asia",
+      "event_location": "Amagasaki, Hyogo, Japan",
+      "event_timezone": "Asia/Tokyo",
+      "event_local_datetime": "2026-12-04T13:04:27+09:00",
+      "event_utc_datetime": "2026-12-04T04:04:27Z",
+      "reported_date": "2026-12-04",
+      "lat": 34.72,
+      "lon": 135.41,
+      "image": "assets/img-japan-marriage.png",
+      "first_reported": "Lawyers said on Friday 4 Dec that the Amagasaki branch of the Kobe Family Court recognised an overseas same-sex marriage, believed to be the first of its kind in Japan. The ruling was delivered on Tuesday 1 Dec: the court held the marriage of Rei Watanabe-Prosper and Coralie Watanabe-Prosper, married in France in 2018, valid under Japanese law and ordered the mayor to accept their marriage notification. The decision does not set a binding precedent and the city is considering an appeal.",
+      "primary_basis": "Reuters (SRN copy) 04:04:27Z 4 Dec; AsiaOne 05:24:52Z; Attitude 4 Dec (ruling 1 Dec).",
+      "sources": [
+        "https://www.asiaone.com/asia/japan-court-recognises-overseas-same-sex-marriage-first-its-kind",
+        "https://srnnews.com/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say/",
+        "https://www.attitude.co.uk/news/japan-court-recognises-same-sex-marriage-performed-overseas-541291/"
+      ],
+      "source_dates": {
+        "https://www.asiaone.com/asia/japan-court-recognises-overseas-same-sex-marriage-first-its-kind": "2026-12-04",
+        "https://srnnews.com/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say/": "2026-12-04",
+        "https://www.attitude.co.uk/news/japan-court-recognises-same-sex-marriage-performed-overseas-541291/": "2026-12-04"
+      }
+    },
+    {
+      "id": "hormuz-mines",
+      "tier": 2,
+      "label": "Guards claim 3 tankers mined",
+      "region": "Middle East",
+      "event_location": "Strait of Hormuz",
+      "event_timezone": "Asia/Tehran",
+      "event_local_datetime": "2026-12-04T13:47:44+03:30",
+      "event_utc_datetime": "2026-12-04T10:17:44Z",
+      "reported_date": "2026-12-04",
+      "lat": 26.5,
+      "lon": 56.25,
+      "image": "assets/img-hormuz-mines.png",
+      "first_reported": "Iran's Revolutionary Guards navy said on Friday 4 Dec that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, exploding and catching fire, with two tankers hit north of Oman's Khasab port and a third off Musandam. The IRGC named no vessels and gave no further details; Reuters could not independently verify the report. The alleged strikes are dated to Thursday night 3 Dec; only the announcement and first reports fall on 4 Dec.",
+      "primary_basis": "Reuters (gCaptain copy) 4 Dec; TASS 4 Dec; SAFETY4SEA 12:12:29Z 4 Dec.",
+      "sources": [
+        "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+        "https://tass.com/defense/2151247",
+        "https://safety4sea.com/iran-claims-tankers-struck-naval-mines-in-strait-of-hormuz/"
+      ],
+      "source_dates": {
+        "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/": "2026-12-04",
+        "https://tass.com/defense/2151247": "2026-12-04",
+        "https://safety4sea.com/iran-claims-tankers-struck-naval-mines-in-strait-of-hormuz/": "2026-12-04"
+      }
+    },
+    {
+      "id": "macron-transcript",
+      "tier": 2,
+      "label": "Russia calls in envoys",
+      "region": "Europe/Russia",
+      "event_location": "Moscow, Russia",
+      "event_timezone": "Europe/Moscow",
+      "event_local_datetime": "2026-12-04T10:00:00+03:00",
+      "event_utc_datetime": "2026-12-04T07:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 55.76,
+      "lon": 37.62,
+      "image": "assets/img-macron-transcript.png",
+      "first_reported": "The British and French ambassadors attended the Russian Foreign Ministry in Moscow on Friday morning 4 Dec after Moscow summoned them over a purported transcript of an Oct 16 call between PM Andy Burnham and President Macron; both governments say the transcript is fake and no such call took place. British ambassador Nigel Casey told reporters on arrival it was 'a fake, of course'. The transcript first appeared around 1 Dec on Medium, in Japanese, and was amplified by Russian state media. AP reported the summons was issued late Thursday; Le Monde and The Times place the summons on Friday. 10:00 is a proxy for Friday morning; the exact hour was not stated.",
+      "primary_basis": "AP (Reflector) 4 Dec; CNN 4 Dec; The Times 4 Dec (Casey: 'It's a fake, of course').",
+      "sources": [
+        "https://www.reflector.com/news/national/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake/article_73f3c481-56d4-5e17-a984-f9436aa2b890.html",
+        "https://www.byteseu.com/2566231/",
+        "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl?cid=external-feeds_iluminar_meta"
+      ],
+      "source_dates": {
+        "https://www.reflector.com/news/national/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake/article_73f3c481-56d4-5e17-a984-f9436aa2b890.html": "2026-12-04",
+        "https://www.byteseu.com/2566231/": "2026-12-04",
+        "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl?cid=external-feeds_iluminar_meta": "2026-12-04"
+      }
+    },
+    {
+      "id": "pakistan-polio",
+      "tier": 2,
+      "label": "Pakistan reports 12th polio case",
+      "region": "South Asia",
+      "event_location": "Bannu, Khyber Pakhtunkhwa, Pakistan",
+      "event_timezone": "Asia/Karachi",
+      "event_local_datetime": "2026-12-04T18:52:00+05:00",
+      "event_utc_datetime": "2026-12-04T13:52:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 33.53,
+      "lon": 70.63,
+      "image": "assets/img-pakistan-polio.png",
+      "first_reported": "The National Emergency Operations Centre (NEOC) confirmed on Friday 4 Dec that a five-year-old child in Bannu district, Khyber Pakhtunkhwa, had tested positive for polio, Pakistan's 12th case of 2026 and Bannu's fourth this year; the NEOC cited security-related access restrictions that have left children unvaccinated. 18:52 is the Abb Takk publication stamp converted to Pakistan time.",
+      "primary_basis": "NEOC confirmation via Pakhtun Digital, dated 4 Dec; Abb Takk News, published 13:52Z 4 Dec.",
+      "sources": [
+        "https://pakhtundigital.com/polio-alarm-in-kp-as-another-child-tests-positive-in-bannu/",
+        "https://abbtakk.tv/fourth-polio-case-in-bannu-brings-pakistans-2026-total-to-12/"
+      ],
+      "source_dates": {
+        "https://pakhtundigital.com/polio-alarm-in-kp-as-another-child-tests-positive-in-bannu/": "2026-12-04",
+        "https://abbtakk.tv/fourth-polio-case-in-bannu-brings-pakistans-2026-total-to-12/": "2026-12-04"
+      }
+    },
+    {
+      "id": "idf-golan-clash",
+      "tier": 2,
+      "label": "IDF: six die in S. Syria",
+      "region": "Middle East",
+      "event_location": "Abidin village, Yarmouk Basin, Daraa province, southern Syria",
+      "event_timezone": "Asia/Damascus",
+      "event_local_datetime": "2026-12-04T17:37:13+03:00",
+      "event_utc_datetime": "2026-12-04T14:37:13Z",
+      "reported_date": "2026-12-04",
+      "lat": 32.73,
+      "lon": 35.88,
+      "image": "assets/img-idf-golan-clash.png",
+      "first_reported": "The IDF said on Friday 4 Dec that its forces killed six armed men near the village of Abidin in the Yarmouk Basin, Daraa province, southern Syria, after the men fired on and downed an Israeli drone; helicopters, tanks and artillery were used, and one helicopter was lightly damaged by small-arms fire with no crew injuries. Sources say only Friday afternoon; no exact hour was stated, so 17:37 local is the earliest wire publication time. The gunmen's identities are unconfirmed.",
+      "primary_basis": "Reuters 14:37:13Z 4 Dec; Jerusalem Post 18:50:12Z 4 Dec; Long War Journal 19:48:43Z 4 Dec.",
+      "sources": [
+        "https://ktwb.com/2026/12/04/israeli-military-says-it-struck-armed-suspects-in-southern-syria/",
+        "https://www.europesays.com/3421252/",
+        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
+      ],
+      "source_dates": {
+        "https://ktwb.com/2026/12/04/israeli-military-says-it-struck-armed-suspects-in-southern-syria/": "2026-12-04",
+        "https://www.europesays.com/3421252/": "2026-12-04",
+        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php": "2026-12-04"
+      }
+    },
+    {
+      "id": "colombia-arrests",
+      "tier": 2,
+      "label": "Three held in Cali media bombings",
+      "region": "Latin America",
+      "event_location": "Cali, Colombia",
+      "event_timezone": "America/Bogota",
+      "event_local_datetime": "2026-12-04T06:00:00-05:00",
+      "event_utc_datetime": "2026-12-04T11:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 3.42,
+      "lon": -76.52,
+      "image": "assets/img-colombia-arrests.png",
+      "first_reported": "Colombian police said on Friday 4 Dec they had detained three people in an early-morning operation in Cali, two adults and a 16-year-old, alleged to belong to a FARC dissident cell under Ivan Mordisco and linked to seven attacks, including the bombings of the RCN headquarters in November and Caracol Radio on 2 Dec.",
+      "primary_basis": "Al Jazeera via Jamaica Inquirer 4 Dec; Magna Bureau (citing Al Jazeera, RCN, Infobae, El Tiempo), 23:08 GMT 4 Dec.",
+      "sources": [
+        "https://jamaicainquirer.com/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets/",
+        "https://magnabureau.space/article-colombia-arrests-three-linked-bombing-attacks"
+      ],
+      "source_dates": {
+        "https://jamaicainquirer.com/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets/": "2026-12-04",
+        "https://magnabureau.space/article-colombia-arrests-three-linked-bombing-attacks": "2026-12-04"
+      }
+    },
+    {
+      "id": "tsmc-100bn",
+      "tier": 2,
+      "label": "TSMC adds $100B in US",
+      "region": "North America",
+      "event_location": "Phoenix, Arizona, USA",
+      "event_timezone": "America/Phoenix",
+      "event_local_datetime": "2026-12-04T13:05:54-07:00",
+      "event_utc_datetime": "2026-12-04T20:05:54Z",
+      "reported_date": "2026-12-04",
+      "lat": 33.45,
+      "lon": -112.07,
+      "image": "assets/img-tsmc-100bn.png",
+      "first_reported": "TSMC CEO C.C. Wei announced on Friday 4 Dec, at the groundbreaking for the fifth phase of its Phoenix campus attended by President Trump, that TSMC will invest an additional $100 billion in the US, taking its total planned US investment to $365 billion. The $100B is a new pledge on top of $265B already committed.",
+      "primary_basis": "Reuters 20:05:54Z 4 Dec; TechCrunch 2:07 PM PST 4 Dec.",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/",
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/asia-pacific/tsmc-invest-additional-100-billion-us-2026-12-04/": "2026-12-04",
+        "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": "2026-12-04"
+      }
+    },
+    {
+      "id": "lagarde-wef-chair",
+      "tier": 2,
+      "label": "Lagarde to chair WEF",
+      "region": "Europe",
+      "event_location": "Geneva, Switzerland",
+      "event_timezone": "Europe/Zurich",
+      "event_local_datetime": "2026-12-04T18:39:14+01:00",
+      "event_utc_datetime": "2026-12-04T17:39:14Z",
+      "reported_date": "2026-12-04",
+      "lat": 46.2,
+      "lon": 6.14,
+      "image": "assets/img-lagarde-wef-chair.png",
+      "first_reported": "The World Economic Forum announced on Friday 4 Dec that its Board of Trustees voted unanimously to offer outgoing European Central Bank President Christine Lagarde the position of Chair, succeeding Klaus Schwab, with a start expected in the second half of March 2027. The appointment is an offer Lagarde plans to accept subject to ECB Ethics Committee and Governing Council clearance; she steps down from the ECB on 7 Feb 2027.",
+      "primary_basis": "WEF announcement (primary) 4 Dec; Reuters 17:39:14Z 4 Dec.",
+      "sources": [
+        "https://www.weforum.org/media/christine-lagarde-wef-chair-world-economic-forum",
+        "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/"
+      ],
+      "source_dates": {
+        "https://www.weforum.org/media/christine-lagarde-wef-chair-world-economic-forum": "2026-12-04",
+        "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/": "2026-12-04"
+      }
+    },
+    {
+      "id": "madagascar-warrant",
+      "tier": 2,
+      "label": "Madagascar warrant",
+      "region": "Africa",
+      "event_location": "Antananarivo, Madagascar",
+      "event_timezone": "Indian/Antananarivo",
+      "event_local_datetime": "2026-12-04T20:44:36+03:00",
+      "event_utc_datetime": "2026-12-04T17:44:36Z",
+      "reported_date": "2026-12-04",
+      "lat": -18.88,
+      "lon": 47.51,
+      "image": "assets/img-madagascar-warrant.png",
+      "first_reported": "Madagascar's Anti-Corruption Court issued an international arrest warrant on Friday 4 Dec for former President Andry Rajoelina and former Prime Minister Christian Ntsay on charges of financing terrorism and financing the acquisition of weapons of war, the Justice Ministry said.",
+      "primary_basis": "Reuters 17:44:36Z 4 Dec; KTWB/Reuters 17:44:28Z 4 Dec.",
+      "sources": [
+        "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/",
+        "https://ktwb.com/2026/12/04/madagascar-court-issues-international-warrant-for-ex-president/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/africa/madagascar-court-issues-international-warrant-ex-president-2026-12-04/": "2026-12-04",
+        "https://ktwb.com/2026/12/04/madagascar-court-issues-international-warrant-for-ex-president/": "2026-12-04"
+      }
+    },
+    {
+      "id": "papua-riots-toll",
+      "tier": 2,
+      "label": "Papua toll 62, police say",
+      "region": "Southeast Asia",
+      "event_location": "Wamena, Papua, Indonesia",
+      "event_timezone": "Asia/Jayapura",
+      "event_local_datetime": "2026-12-04T13:50:00+09:00",
+      "event_utc_datetime": "2026-12-04T04:50:00Z",
+      "reported_date": "2026-12-04",
+      "lat": -4.1,
+      "lon": 138.95,
+      "image": "assets/img-papua-riots-toll.png",
+      "first_reported": "Indonesian police said on Friday 4 Dec that at least 62 people have been killed and 69 injured in days of unrest across Papua region, with 39 dead in Wamena and more than 11,000 displaced; the toll was announced at a police press conference in Jayapura at 1:50 p.m. local time. The unrest erupted on Wednesday 2 Dec, so the 4 Dec item is the toll announcement, not the start of the violence. All casualty figures come from the police; no independent count was found. Later police updates put the combined toll at 64 (62 Papua + 2 Kendari).",
+      "primary_basis": "AP 4 Dec; Xinhua 4 Dec.",
+      "sources": [
+        "https://www.reflector.com/news/national/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_3812c715-165a-5760-a066-9de044f4e684.html",
+        "http://chinaview.cn/20261204/e15b79f73e354029945b92cf4c1e5e23/c.html"
+      ],
+      "source_dates": {
+        "https://www.reflector.com/news/national/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_3812c715-165a-5760-a066-9de044f4e684.html": "2026-12-04",
+        "http://chinaview.cn/20261204/e15b79f73e354029945b92cf4c1e5e23/c.html": "2026-12-04"
+      }
+    },
+    {
+      "id": "netanyahu-inquiry",
+      "tier": 3,
+      "label": "Netanyahu offers Oct 7 inquiry, reform freeze",
+      "region": "Middle East",
+      "event_location": "Jerusalem",
+      "event_timezone": "Asia/Jerusalem",
+      "event_local_datetime": "2026-12-04T15:40:00+02:00",
+      "event_utc_datetime": "2026-12-04T13:40:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 31.78,
+      "lon": 35.22,
+      "first_reported": "In a video message on Friday 4 Dec, caretaker Prime Minister Benjamin Netanyahu renewed a unity-government offer, saying he was prepared to establish a state commission of inquiry into the October 7 failures headed by a mutually agreed judge and to freeze the judicial reform; the Times of Israel reported the offer, and his rival Gadi Eisenkot's bloc still demands that he step aside.",
+      "primary_basis": "LaPresse (Times of Israel), published 13:40Z 4 Dec; Jerusalem Post via EuropeSays 4 Dec.",
+      "sources": [
+        "https://lapresse.us/world/2026/12/04/israel-netanyahu-once-again-calls-for-a-unity-government-commitment-by-commission-on-october-7/",
+        "https://www.europesays.com/3422486/"
+      ],
+      "source_dates": {
+        "https://lapresse.us/world/2026/12/04/israel-netanyahu-once-again-calls-for-a-unity-government-commitment-by-commission-on-october-7/": "2026-12-04",
+        "https://www.europesays.com/3422486/": "2026-12-04"
+      }
+    },
+    {
+      "id": "bolton-sentencing",
+      "tier": 3,
+      "label": "Bolton sentenced to six months over classified notes",
+      "region": "North America",
+      "event_location": "Greenbelt, Maryland, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T14:33:00-05:00",
+      "event_utc_datetime": "2026-12-04T19:33:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 39.0,
+      "lon": -76.88,
+      "first_reported": "A federal judge in Greenbelt, Maryland, on Friday 4 Dec sentenced former US national security adviser John Bolton to six months in prison and a $2.25 million fine for mishandling classified information, after he pleaded guilty to sharing more than 1,000 pages of diary notes containing classified material with his wife and daughter. He must surrender on 8 Feb 2027.",
+      "primary_basis": "CNN 4 Dec; WAMC (NPR), published 14:33 EST 4 Dec.",
+      "sources": [
+        "https://www.cnn.com/2026/12/04/politics/john-bolton-sentencing?cid=external-feeds_iluminar_meta",
+        "https://www.wamc.org/2026-12-04/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classified-materials"
+      ],
+      "source_dates": {
+        "https://www.cnn.com/2026/12/04/politics/john-bolton-sentencing?cid=external-feeds_iluminar_meta": "2026-12-04",
+        "https://www.wamc.org/2026-12-04/john-bolton-sentenced-to-6-months-in-prison-over-sharing-classified-materials": "2026-12-04"
+      }
+    },
+    {
+      "id": "woolworths-breach",
+      "tier": 3,
+      "label": "Woolworths says hackers accessed database of 14M records",
+      "region": "Oceania",
+      "event_location": "Sydney, Australia",
+      "event_timezone": "Australia/Sydney",
+      "event_local_datetime": "2026-12-04T09:00:00+11:00",
+      "event_utc_datetime": "2026-12-03T22:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": -33.87,
+      "lon": 151.21,
+      "first_reported": "Woolworths Group said on Friday 4 Dec it was investigating unauthorised access by cyber criminals to a customer database containing about 14 million Australian member and customer records; names, dates of birth, addresses, emails, phone numbers and Everyday Rewards card numbers were accessed, but not card, bank or password data. The company's chief executive said Woolworths only learned of the incident on Friday morning; the 4 Dec anchor is the company's disclosure. 09:00 is a proxy for the morning disclosure.",
+      "primary_basis": "Woolworths Group statement dated Friday 4 Dec 2026 (primary); AAP, published 06:20Z 4 Dec.",
+      "sources": [
+        "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "https://aapnews.aap.com.au/news/woolworths-hit-by-cyber-attack-hours-after-court-ruling"
+      ],
+      "source_dates": {
+        "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html": "2026-12-04",
+        "https://aapnews.aap.com.au/news/woolworths-hit-by-cyber-attack-hours-after-court-ruling": "2026-12-04"
+      }
+    },
+    {
+      "id": "sadr-tahrir",
+      "tier": 3,
+      "label": "Sadr supporters pack Baghdad square for reform",
+      "region": "Middle East",
+      "event_location": "Baghdad, Iraq",
+      "event_timezone": "Asia/Baghdad",
+      "event_local_datetime": "2026-12-04T12:00:00+03:00",
+      "event_utc_datetime": "2026-12-04T09:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 33.31,
+      "lon": 44.36,
+      "first_reported": "Reuters, Baghdad dateline Dec 4: tens of thousands of followers of Iraqi cleric Moqtada al-Sadr filled Tahrir Square and surrounding streets for unified Friday prayers on 4 Dec in support of Prime Minister Ali al-Zaidi's drive to fight corruption and smuggling and bring weapons under state control; a separate Sunni Endowment prayer was held in western Baghdad. 12:00 is the Friday prayer time; the reports do not give a minute.",
+      "primary_basis": "Reuters via Devdiscourse, created 16:35 IST 4 Dec; Reuters via Sawti 4 Dec.",
+      "sources": [
+        "https://www.devdiscourse.com/article/international/4016578-reformist-iraqi-leader-gains-support-of-followers-of-influential-cleric?amp",
+        "https://sawti.eu/en/news/feed-72734668-da52-4bb9-b1b4-190e0be19326"
+      ],
+      "source_dates": {
+        "https://www.devdiscourse.com/article/international/4016578-reformist-iraqi-leader-gains-support-of-followers-of-influential-cleric?amp": "2026-12-04",
+        "https://sawti.eu/en/news/feed-72734668-da52-4bb9-b1b4-190e0be19326": "2026-12-04"
+      }
+    },
+    {
+      "id": "f16-hormuz",
+      "tier": 3,
+      "label": "US F-16 crashes near Hormuz; pilot rescued",
+      "region": "Middle East",
+      "event_location": "Near the coast of Oman, Strait of Hormuz",
+      "event_timezone": "Asia/Muscat",
+      "event_local_datetime": "2026-12-04T15:00:00+04:00",
+      "event_utc_datetime": "2026-12-04T11:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 26.56,
+      "lon": 56.26,
+      "first_reported": "US Central Command said on Friday 4 Dec that an Air Force F-16 pilot ejected near the coast of Oman by the Strait of Hormuz and was rescued, first by an unmanned US drone boat; the pilot is in good condition and the cause is under investigation. President Trump said the pilot was in great shape and that it was not yet known whether the jet was hit. This is a separate incident from the mine strikes in the strait in the index. 15:00 is a proxy; the reports give the day, not the hour.",
+      "primary_basis": "Wall Street Journal 4 Dec; USA Today (CENTCOM) 4 Dec.",
+      "sources": [
+        "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
+        "https://www.usatoday.com/story/news/nation/2026/12/04/pilot-rescued-after-f16-goes-down-near-strait-of-hormuz/93094351007/"
+      ],
+      "source_dates": {
+        "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05": "2026-12-04",
+        "https://www.usatoday.com/story/news/nation/2026/12/04/pilot-rescued-after-f16-goes-down-near-strait-of-hormuz/93094351007/": "2026-12-04"
+      }
+    },
+    {
+      "id": "duterte-testifies",
+      "tier": 3,
+      "label": "Sara Duterte testifies in impeachment trial",
+      "region": "Southeast Asia",
+      "event_location": "Pasay City, Philippines",
+      "event_timezone": "Asia/Manila",
+      "event_local_datetime": "2026-12-04T10:16:00+08:00",
+      "event_utc_datetime": "2026-12-04T02:16:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 14.54,
+      "lon": 120.99,
+      "first_reported": "Vice President Sara Duterte took the witness stand in her Senate impeachment trial in Pasay City on Friday 4 Dec, taking the oath at 10:16 a.m. to answer the unexplained-wealth charge; after the hearing, her lawyers rested the defence case.",
+      "primary_basis": "UNTV News live coverage 4 Dec; Asian Journal 4 Dec; Xinhua via People's Daily Online 4 Dec.",
+      "sources": [
+        "https://www.untvnews.com/news/vp-sara-takes-the-witness-stand",
+        "https://asianjournal.com/philippines/sara-duterte-rests-defense-senate-prepares-for-verdict/",
+        "https://peoplesdaily.pdnews.cn/world/er/30053702837"
+      ],
+      "source_dates": {
+        "https://www.untvnews.com/news/vp-sara-takes-the-witness-stand": "2026-12-04",
+        "https://asianjournal.com/philippines/sara-duterte-rests-defense-senate-prepares-for-verdict/": "2026-12-04",
+        "https://peoplesdaily.pdnews.cn/world/er/30053702837": "2026-12-04"
+      }
+    },
+    {
+      "id": "tunisia-boat",
+      "tier": 3,
+      "label": "23 migrants die as boat sinks off Tunisia",
+      "region": "Africa",
+      "event_location": "Off Mahdia, Tunisia",
+      "event_timezone": "Africa/Tunis",
+      "event_local_datetime": "2026-12-04T20:30:00+01:00",
+      "event_utc_datetime": "2026-12-04T19:30:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 35.5,
+      "lon": 11.06,
+      "first_reported": "Reuters, Tunis dateline Dec 4: at least 23 migrants from sub-Saharan African countries died when their boat sank off Tunisia's eastern coast on Friday 4 Dec after departing Maloulch near Mahdia; 15 others were rescued, the head of a migrant rights group said, and four children were among the dead. AFP, via the Mahdia prosecutor's spokesman, reported at least 14 rescued with searches continuing.",
+      "primary_basis": "Reuters 4 Dec; AFP via Al Jazeera 4 Dec.",
+      "sources": [
+        "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/",
+        "https://www.europesays.com/3421749/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/africa/least-23-african-migrants-die-after-boat-sinks-off-tunisia-2026-12-04/": "2026-12-04",
+        "https://www.europesays.com/3421749/": "2026-12-04"
+      }
+    },
+    {
+      "id": "emylee-thai-return",
+      "tier": 3,
+      "label": "Medicare fugitive Emylee Thai back from Vietnam",
+      "region": "North America",
+      "event_location": "Houston, Texas, USA",
+      "event_timezone": "America/Chicago",
+      "event_local_datetime": "2026-12-04T12:00:00-06:00",
+      "event_utc_datetime": "2026-12-04T18:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 29.76,
+      "lon": -95.37,
+      "first_reported": "The US Justice Department announced on Friday 4 Dec that Emylee Thai, a former Houston laboratory owner accused of submitting about $142 million in fraudulent Medicare claims, had been removed from Vietnam and brought back to Houston to face federal charges. Thai fled in 2022 after cutting off her GPS ankle monitor and was captured in Vietnam in September. 12:00 is a proxy; the announcement hour was not stated.",
+      "primary_basis": "Fox News via Daily Fox News 4 Dec; Rothman Report (DOJ announcement) 4 Dec.",
+      "sources": [
+        "https://dailyfoxnews.com/news/100296/fbi-most-wanted-fraudster-brought-back-to-us-after-fleeing-142m-medicare-fraud",
+        "https://therothmanreport.com/courts/emylee-thai-most-wanted-fraudster-returned-houston-medicare/"
+      ],
+      "source_dates": {
+        "https://dailyfoxnews.com/news/100296/fbi-most-wanted-fraudster-brought-back-to-us-after-fleeing-142m-medicare-fraud": "2026-12-04",
+        "https://therothmanreport.com/courts/emylee-thai-most-wanted-fraudster-returned-houston-medicare/": "2026-12-04"
+      }
+    },
+    {
+      "id": "nizhny-drones",
+      "tier": 3,
+      "label": "Ukraine says it hit Sverdlov explosives plant in Dzerzhinsk",
+      "region": "Europe",
+      "event_location": "Dzerzhinsk, Nizhny Novgorod region, Russia",
+      "event_timezone": "Europe/Moscow",
+      "event_local_datetime": "2026-12-04T03:00:00+03:00",
+      "event_utc_datetime": "2026-12-04T00:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 56.24,
+      "lon": 43.46,
+      "first_reported": "Reuters, Dec 4: Ukraine said its forces struck the Sverdlov explosives plant and the 53rd arsenal in Russia's Nizhny Novgorod region overnight on 4 Dec; Governor Gleb Nikitin said more than 80 Ukrainian drones were intercepted and two industrial enterprises were damaged. These are different facilities from the Sarov nuclear centre in the lead story, in the same region on the same night, and a Ukrainian official said Ukraine did not attack that centre. 03:00 is a proxy for the overnight strike.",
+      "primary_basis": "Reuters via KRRO 4 Dec; Reuters via WTBX 4 Dec.",
+      "sources": [
+        "https://krro.com/2026/12/04/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets/",
+        "https://wtbx.com/2026/12/04/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets/"
+      ],
+      "source_dates": {
+        "https://krro.com/2026/12/04/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets/": "2026-12-04",
+        "https://wtbx.com/2026/12/04/zelenskiy-says-ukraine-hit-russian-explosives-maker-other-military-targets/": "2026-12-04"
+      }
+    },
+    {
+      "id": "cdc-uninsured",
+      "tier": 3,
+      "label": "CDC: 29.8M Americans uninsured in early 2026",
+      "region": "North America",
+      "event_location": "Hyattsville, Maryland, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T10:00:00-05:00",
+      "event_utc_datetime": "2026-12-04T15:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 38.96,
+      "lon": -76.95,
+      "first_reported": "Reuters, Dec 4: preliminary data released on Friday 4 Dec by the National Center for Health Statistics, part of the US Centers for Disease Control and Prevention, estimated that 29.8 million people of all ages in the United States were uninsured between February and June 2026, 8.8 percent of the population, up from 28 million in all of 2025. The authors cautioned that the preliminary five-month data may lack statistical significance. 10:00 is a proxy for the release.",
+      "primary_basis": "Phase-2 verification (5 Dec): the official CDC NHIS Early Release page (cdc.gov/nchs/nhis/early-release) lists this report, 'Health Insurance Coverage: Early Release of Estimates from the National Health Interview Survey, February-June 2026', as released 12/04/2026, and the page itself is stamped 'Updated: December 4, 2026'. Reuters' story is datelined Dec 4 and says the data was 'released on Friday'. One affiliate copy (Duke Country) carries a 22:03 CST 3 Dec posting stamp, but the official release date is 4 Dec, so the story stays. Reuters via Duke Country 4 Dec; Reuters via SRN News 4 Dec; Al Jazeera report of the same release 4 Dec.",
+      "sources": [
+        "https://www.cdc.gov/nchs/nhis/early-release/index.html",
+        "https://dukecountry.fm/2026/12/03/nearly-30-million-americans-were-uninsured-in-first-half-of-2026-preliminary-data-shows/",
+        "https://srnnews.com/nearly-30-million-americans-were-uninsured-in-first-half-of-2026-preliminary-data-shows/"
+      ],
+      "source_dates": {
+        "https://www.cdc.gov/nchs/nhis/early-release/index.html": "2026-12-04",
+        "https://dukecountry.fm/2026/12/03/nearly-30-million-americans-were-uninsured-in-first-half-of-2026-preliminary-data-shows/": "2026-12-04",
+        "https://srnnews.com/nearly-30-million-americans-were-uninsured-in-first-half-of-2026-preliminary-data-shows/": "2026-12-04"
+      }
+    },
+    {
+      "id": "uzbekistan-party",
+      "tier": 3,
+      "label": "Uzbek ruling party elects president's daughter as leader",
+      "region": "Central Asia",
+      "event_location": "Tashkent, Uzbekistan",
+      "event_timezone": "Asia/Tashkent",
+      "event_local_datetime": "2026-12-04T15:00:00+05:00",
+      "event_utc_datetime": "2026-12-04T10:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 41.31,
+      "lon": 69.24,
+      "first_reported": "Reuters, Tashkent dateline Dec 4: delegates at the second congress of Uzbekistan's ruling party on Friday 4 Dec unanimously elected Saida Mirziyoyeva, the president's daughter and head of the Presidential Administration, as party leader, and renamed the party New Uzbekistan; her candidacy was proposed by Prime Minister Abdulla Aripov. 15:00 is a proxy for the congress session.",
+      "primary_basis": "Reuters via Duke Country 4 Dec; Yep.uz (Tashkent) 4 Dec.",
+      "sources": [
+        "https://dukecountry.fm/2026/12/04/uzbek-ruling-party-proposes-presidents-powerful-daughter-as-new-leader/",
+        "https://yep.uz/en/2026/12/saida-mirziyoyeva-new-uzbekistan-party-chair/"
+      ],
+      "source_dates": {
+        "https://dukecountry.fm/2026/12/04/uzbek-ruling-party-proposes-presidents-powerful-daughter-as-new-leader/": "2026-12-04",
+        "https://yep.uz/en/2026/12/saida-mirziyoyeva-new-uzbekistan-party-chair/": "2026-12-04"
+      }
+    },
+    {
+      "id": "oecd-forecast",
+      "tier": 3,
+      "label": "OECD lifts 2026 world growth forecast to 3.2%",
+      "region": "Europe",
+      "event_location": "Paris, France",
+      "event_timezone": "Europe/Paris",
+      "event_local_datetime": "2026-12-04T11:00:00+01:00",
+      "event_utc_datetime": "2026-12-04T10:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 48.86,
+      "lon": 2.35,
+      "first_reported": "Reuters, Paris dateline Dec 4: the OECD published its Economic Outlook on Friday 4 Dec, raising its forecast for world growth in 2026 to 3.2 percent from 2.9 percent in its September interim outlook, saying the global economy had weathered this year's energy shock better than expected, helped by AI-related investment.",
+      "primary_basis": "Reuters via Euronext Live 4 Dec; FXStreet (OECD outlook) 4 Dec.",
+      "sources": [
+        "https://live.euronext.com/en/financial-news/oecd-lifts-global-growth-forecasts-economy-weathers-energy-shock",
+        "https://www.fxstreet.com/news/oecd-raises-2026-world-gdp-growth-forecast-to-32-202612041024"
+      ],
+      "source_dates": {
+        "https://live.euronext.com/en/financial-news/oecd-lifts-global-growth-forecasts-economy-weathers-energy-shock": "2026-12-04",
+        "https://www.fxstreet.com/news/oecd-raises-2026-world-gdp-growth-forecast-to-32-202612041024": "2026-12-04"
+      }
+    },
+    {
+      "id": "korea-exports",
+      "tier": 3,
+      "label": "Korea fetes $1 trillion exports on Trade Day",
+      "region": "East Asia",
+      "event_location": "Seoul, South Korea",
+      "event_timezone": "Asia/Seoul",
+      "event_local_datetime": "2026-12-04T10:00:00+09:00",
+      "event_utc_datetime": "2026-12-04T01:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 37.57,
+      "lon": 126.98,
+      "first_reported": "President Lee Jae-myung addressed the 63rd Trade Day ceremony at COEX in Seoul on Friday 4 Dec, marking South Korea's annual exports passing $1 trillion for the first time, and presented Export Tower awards. The $1 trillion line itself was crossed on 19 Nov; the 4 Dec anchor is the Trade Day ceremony celebrating the milestone. 10:00 is a proxy for the morning ceremony.",
+      "primary_basis": "Korea JoongAng Daily, published 05:24Z 4 Dec; Seoul Economic Daily (English) 4 Dec.",
+      "sources": [
+        "https://www.koreajoongangdaily.com/business/lee-vows-shared-prosperity-as-korea-roars-to-ranks-of-global-top-four-exporters/13006702",
+        "https://en.sedaily.com/business/2026/12/04/korea-becomes-fourth-nation-to-top-1-trillion-in-exports"
+      ],
+      "source_dates": {
+        "https://www.koreajoongangdaily.com/business/lee-vows-shared-prosperity-as-korea-roars-to-ranks-of-global-top-four-exporters/13006702": "2026-12-04",
+        "https://en.sedaily.com/business/2026/12/04/korea-becomes-fourth-nation-to-top-1-trillion-in-exports": "2026-12-04"
+      }
+    },
+    {
+      "id": "germany-artifacts",
+      "tier": 3,
+      "label": "German state returns 8,000+ looted finds to Greece",
+      "region": "Europe",
+      "event_location": "Berlin, Germany",
+      "event_timezone": "Europe/Berlin",
+      "event_local_datetime": "2026-12-04T17:56:00+01:00",
+      "event_utc_datetime": "2026-12-04T16:56:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 52.52,
+      "lon": 13.4,
+      "first_reported": "The Greek Culture Ministry announced on Friday 4 Dec that more than 8,000 prehistoric finds excavated at Seidi Cave in Boeotia during the German occupation in 1941 were formally handed back at the Greek Embassy in Berlin: 8,086 stone artefacts, three bone artefacts, 29 pottery sherds and 677 bone fragments, returned by the German state of Saxony-Anhalt.",
+      "primary_basis": "Xinhua via NAMPA, Athens dateline 4 Dec; AFP/DPA via BytesEU, published 16:56Z 4 Dec.",
+      "sources": [
+        "https://www.nampa.org/text/23082612",
+        "https://www.byteseu.com/2567775/"
+      ],
+      "source_dates": {
+        "https://www.nampa.org/text/23082612": "2026-12-04",
+        "https://www.byteseu.com/2567775/": "2026-12-04"
+      }
+    },
+    {
+      "id": "us-stocks",
+      "tier": 3,
+      "label": "Nasdaq falls 2.4%",
+      "region": "North America",
+      "event_location": "New York, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T16:00:00-05:00",
+      "event_utc_datetime": "2026-12-04T21:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 40.71,
+      "lon": -74.01,
+      "first_reported": "US stocks closed sharply lower on Friday 4 Dec: the Dow fell 396.08 points (-0.77%) to 50,760.79, the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq Composite tumbled 2.37% to 24,186.78, led by Nvidia (-7.81%) on AI worries and the surprise November jobs loss of 6,000. Correction: the Dow's seven-session winning streak ended on Thursday 3 Dec, not on Friday; the checker's original framing had the two days mixed up.",
+      "primary_basis": "Xinhua market close 4 Dec; AP Closing Bell (WPTF) 4 Dec; Reuters/Devdiscourse 4 Dec.",
+      "sources": [
+        "http://chinaview.cn/20261205/7738c73261a34040a4df6ad31e876692/c.html",
+        "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+        "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp"
+      ],
+      "source_dates": {
+        "http://chinaview.cn/20261205/7738c73261a34040a4df6ad31e876692/c.html": "2026-12-04",
+        "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/": "2026-12-04",
+        "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp": "2026-12-04"
+      }
+    },
+    {
+      "id": "aceh-gam",
+      "tier": 3,
+      "label": "Aceh flies Bulan Bintang flag for GAM 50th",
+      "region": "Southeast Asia",
+      "event_location": "Aceh Besar, Aceh, Indonesia",
+      "event_timezone": "Asia/Jakarta",
+      "event_local_datetime": "2026-12-04T09:00:00+07:00",
+      "event_utc_datetime": "2026-12-04T02:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 5.51,
+      "lon": 95.41,
+      "first_reported": "ANTARA, Aceh Besar, Dec 4: members of the Aceh Transitional Committee (KPA) and residents raised the Bulan Bintang flag beside the Red and White at the Wali Nanggroe Palace on Friday 4 Dec for the 50th anniversary of the Free Aceh Movement (GAM, declared 4 Dec 1976); the central government permitted the raising for that day only, 06:00 to 18:00, with the Red and White flying higher. 09:00 is a proxy for the morning ceremony.",
+      "primary_basis": "ANTARA Foto, published 13:56 WIB 4 Dec (primary wire); NTV News 4 Dec.",
+      "sources": [
+        "https://www.antarafoto.com/amp/view/2921571/commemoration-of-the-50th-anniversary-of-the-free-aceh-movement",
+        "https://www.ntvnews.id/news/01129176/bendera-bulan-bintang-diizinkan-berkibar-di-aceh-saat-milad-gam"
+      ],
+      "source_dates": {
+        "https://www.antarafoto.com/amp/view/2921571/commemoration-of-the-50th-anniversary-of-the-free-aceh-movement": "2026-12-04",
+        "https://www.ntvnews.id/news/01129176/bendera-bulan-bintang-diizinkan-berkibar-di-aceh-saat-milad-gam": "2026-12-04"
+      }
+    },
+    {
+      "id": "hawks-76ers",
+      "tier": 3,
+      "label": "Hawks beat 76ers 107-98 in NBA Cup quarterfinal",
+      "region": "North America",
+      "event_location": "Atlanta, Georgia, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T19:30:00-05:00",
+      "event_utc_datetime": "2026-12-05T00:30:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 33.75,
+      "lon": -84.39,
+      "first_reported": "The Atlanta Hawks beat the Philadelphia 76ers 107-98 in an NBA Cup quarterfinal at State Farm Arena in Atlanta on Friday night 4 Dec, Aaron Wiggins scoring all 18 of his points in the fourth quarter as Atlanta rallied from 13 points down to reach the semifinals.",
+      "primary_basis": "AP via Sportsnet 4 Dec; AP via The Score 4 Dec.",
+      "sources": [
+        "https://www.sportsnet.ca/nba/article/hawks-rally-to-beat-76ers-in-nba-cup-quarterfinals/",
+        "https://www.thescore.com/nba/news/3675925"
+      ],
+      "source_dates": {
+        "https://www.sportsnet.ca/nba/article/hawks-rally-to-beat-76ers-in-nba-cup-quarterfinals/": "2026-12-04",
+        "https://www.thescore.com/nba/news/3675925": "2026-12-04"
+      }
+    },
+    {
+      "id": "solidigm",
+      "tier": 3,
+      "label": "Solidigm drops $45B New York NAND plant plan, sources say",
+      "region": "North America",
+      "event_location": "Marcy, New York, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T09:00:00-05:00",
+      "event_utc_datetime": "2026-12-04T14:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 43.07,
+      "lon": -75.22,
+      "first_reported": "Reuters, New York/Seoul dateline Dec 4: SK hynix's US subsidiary Solidigm dropped its plan to build a $45 billion NAND flash memory factory complex in Marcy, upstate New York, and terminated its option to lease the site; a spokesperson for Governor Kathy Hochul confirmed the withdrawal on Friday. Oneida County was notified on 3 Dec and the lease option ended then; the 4 Dec anchor is the public disclosure, the Reuters report and the governor's confirmation on Friday 4 Dec. Sources cited a slowing NAND market and Washington's stalled approval of equipment licences for SK hynix's Dalian plant in China. 09:00 is a proxy for the Friday-morning disclosure.",
+      "primary_basis": "Reuters 4 Dec; Reuters via WDSM 4 Dec.",
+      "sources": [
+        "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/",
+        "https://wdsm710.com/2026/12/04/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/": "2026-12-04",
+        "https://wdsm710.com/2026/12/04/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources/": "2026-12-04"
+      }
+    },
+    {
+      "id": "japan-rice",
+      "tier": 3,
+      "label": "Japan plans to shorten rice reserve storage to about 3 years",
+      "region": "East Asia",
+      "event_location": "Tokyo, Japan",
+      "event_timezone": "Asia/Tokyo",
+      "event_local_datetime": "2026-12-04T14:00:00+09:00",
+      "event_utc_datetime": "2026-12-04T05:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 35.68,
+      "lon": 139.69,
+      "first_reported": "Kyodo, Tokyo dateline Dec 4: Japan's agriculture ministry said on Friday 4 Dec it plans to shorten the storage period for government rice reserves from about five years to about three years from fiscal 2028, the first overhaul of the system since fiscal 2011, and to raise annual stockpile purchases from 200,000 tons to 270,000 tons; the plan, presented to the ministry's food council on the 4th, also covers buying 290,000 tons from next year's crop to rebuild reserves toward about 1 million tons by June 2028. 14:00 is a proxy for the council meeting.",
+      "primary_basis": "Kyodo News digest, Dec 4; Jiji report via BigGo Finance 4 Dec.",
+      "sources": [
+        "https://japanseafood.store/articles/-/93475",
+        "https://finance.biggo.com/news/904fd8a1-2599-47e6-ab05-3b662cee8bf8"
+      ],
+      "source_dates": {
+        "https://japanseafood.store/articles/-/93475": "2026-12-04",
+        "https://finance.biggo.com/news/904fd8a1-2599-47e6-ab05-3b662cee8bf8": "2026-12-04"
+      }
+    },
+    {
+      "id": "falcon9-launch",
+      "tier": 3,
+      "label": "Falcon 9 satellites up",
+      "region": "North America",
+      "event_location": "Cape Canaveral, Florida, USA",
+      "event_timezone": "America/New_York",
+      "event_local_datetime": "2026-12-04T07:55:00-05:00",
+      "event_utc_datetime": "2026-12-04T12:55:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 28.39,
+      "lon": -80.61,
+      "first_reported": "A SpaceX Falcon 9 launched the MDA CHORUS mission from Cape Canaveral at 7:55 a.m. EST on Friday 4 Dec, carrying two MDA CHORUS radar satellites plus two ICEYE rideshare satellites and the Rose/SEOPS satellite, five in total, all deployed successfully. It was the 126th Falcon 9 flight of 2026; booster B1090 flew its 15th flight and landed at Landing Zone 40.",
+      "primary_basis": "SpaceX launch page (primary) 4 Dec; MDA/PRNewswire 17:50Z 4 Dec; Spaceflight Now 4 Dec.",
+      "sources": [
+        "https://www.spacex.com/launches/mdachorus",
+        "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html",
+        "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+      ],
+      "source_dates": {
+        "https://www.spacex.com/launches/mdachorus": "2026-12-04",
+        "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html": "2026-12-04",
+        "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/": "2026-12-04"
+      }
+    },
+    {
+      "id": "bertrand-cyclone",
+      "tier": 3,
+      "label": "Cyclone Bertrand forms southwest of Bengkulu",
+      "region": "Southeast Asia",
+      "event_location": "Indian Ocean, southwest of Bengkulu, Indonesia",
+      "event_timezone": "Asia/Jakarta",
+      "event_local_datetime": "2026-12-04T01:00:00+07:00",
+      "event_utc_datetime": "2026-12-03T18:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": -5.2,
+      "lon": 100.4,
+      "first_reported": "BMKG (TCWC Jakarta): Tropical Cyclone Bertrand, developed from seed system 90S, reached tropical cyclone intensity at 01:00 WIB on Friday 4 Dec in the Indian Ocean southwest of Bengkulu and was forecast to strengthen toward category 3 while moving west-northwest away from Indonesia; BMKG warned of moderate to heavy rain in Bengkulu and West Sumatra and waves of 1.25 to 2.5 metres in western waters.",
+      "primary_basis": "BMKG statement via Media Kompeten, published 12:11 WIB 4 Dec; BengkuluNow, published 17:15 WIB 4 Dec.",
+      "sources": [
+        "https://www.mediakompeten.co.id/bmkg-peringatkan-hujan-lebat-siklon",
+        "https://bengkulunow.com/bengkulu/bmkg-pantau-siklon-tropis-bertrand-di-samudra-hindia-barat-daya-bengkulu"
+      ],
+      "source_dates": {
+        "https://www.mediakompeten.co.id/bmkg-peringatkan-hujan-lebat-siklon": "2026-12-04",
+        "https://bengkulunow.com/bengkulu/bmkg-pantau-siklon-tropis-bertrand-di-samudra-hindia-barat-daya-bengkulu": "2026-12-04"
+      }
+    },
+    {
+      "id": "spurs-mavericks",
+      "tier": 3,
+      "label": "Spurs beat Mavericks 129-122 in NBA Cup quarterfinal",
+      "region": "North America",
+      "event_location": "Dallas, Texas, United States",
+      "event_timezone": "America/Chicago",
+      "event_local_datetime": "2026-12-04T21:45:00-06:00",
+      "event_utc_datetime": "2026-12-05T03:45:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 32.79,
+      "lon": -96.81,
+      "first_reported": "Reuters, Dec 4: Victor Wembanyama scored 40 points and Dylan Harper added 31 to tie his career high as the visiting San Antonio Spurs defeated the Dallas Mavericks 129-122 in an NBA Cup quarterfinal game in Dallas on Friday night; Cooper Flagg scored 38 for Dallas. 21:45 is a proxy for the final buzzer.",
+      "primary_basis": "Reuters game report, Dec 4; AP report via TSN, Dec 4.",
+      "sources": [
+        "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/",
+        "https://www.tsn.ca/nba/article/wembanyama-scores-40-to-lead-spurs-to-win-over-mavericks-in-nba-cup-quarterfinals/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/sports/basketball/spurs-take-down-mavericks-advance-nba-cup-semifinals--flm-2026-12-05/": "2026-12-05",
+        "https://www.tsn.ca/nba/article/wembanyama-scores-40-to-lead-spurs-to-win-over-mavericks-in-nba-cup-quarterfinals/": "2026-12-05"
+      }
+    },
+    {
+      "id": "brazil-trade",
+      "tier": 3,
+      "label": "Brazil posts $7.7B November trade surplus",
+      "region": "Latin America",
+      "event_location": "Brasilia, Brazil",
+      "event_timezone": "America/Sao_Paulo",
+      "event_local_datetime": "2026-12-04T15:42:06-03:00",
+      "event_utc_datetime": "2026-12-04T18:42:06Z",
+      "reported_date": "2026-12-04",
+      "lat": -15.79,
+      "lon": -47.88,
+      "first_reported": "Reuters (Sao Paulo/Brasilia), Dec 4: Brazil's trade surplus rose 33 percent year-on-year in November to $7.7 billion, official data from the Ministry of Development, Industry, Trade and Services showed on Friday, as higher global oil prices boosted exports; exports rose about 24 percent to $35 billion and crude export values jumped about 127 percent to $7.9 billion. 15:42 is the Reuters publication stamp converted to Brasilia time.",
+      "primary_basis": "Reuters, Dec 4, reporting the ministry's official November trade data; Reuters copy via WDSM, Dec 4.",
+      "sources": [
+        "https://www.reuters.com/world/americas/brazils-trade-surplus-rises-33-higher-oil-prices-boost-exports-2026-12-04/",
+        "https://wdsm710.com/2026/12/04/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports/"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/americas/brazils-trade-surplus-rises-33-higher-oil-prices-boost-exports-2026-12-04/": "2026-12-04",
+        "https://wdsm710.com/2026/12/04/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports/": "2026-12-04"
+      }
+    },
+    {
+      "id": "bendigo-ophir",
+      "tier": 3,
+      "label": "Panel provisionally approves Bendigo-Ophir gold mine",
+      "region": "Oceania",
+      "event_location": "Cromwell, Central Otago, New Zealand",
+      "event_timezone": "Pacific/Auckland",
+      "event_local_datetime": "2026-12-04T19:00:00+13:00",
+      "event_utc_datetime": "2026-12-04T06:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": -45.03,
+      "lon": 169.2,
+      "first_reported": "RNZ (Katie Todd), Dec 4: the fast-track expert panel released its 526-page draft decision on Friday evening, voting 5-2 to grant the main consents for Santana Minerals' Bendigo-Ophir gold mine near Cromwell under strict conditions, while declining two smaller exploration and access requests; comments on the draft conditions close 15 Dec and the final decision is due 20 January 2027. 19:00 is a proxy for the Friday-evening release.",
+      "primary_basis": "RNZ report of the panel's draft decision, Dec 4; Newswire NZ summary of the draft decision.",
+      "sources": [
+        "https://www.daily8.com/en/article/d8_d66aab348a3633a045023672df9871f1e238f38f7e906ff2ac892a24b4e1ed98",
+        "https://newswire.co.nz/2026/12/santana-minerals-central-otago-gold-mine-draft-approval/"
+      ],
+      "source_dates": {
+        "https://www.daily8.com/en/article/d8_d66aab348a3633a045023672df9871f1e238f38f7e906ff2ac892a24b4e1ed98": "2026-12-05",
+        "https://newswire.co.nz/2026/12/santana-minerals-central-otago-gold-mine-draft-approval/": "2026-12-05"
+      }
+    },
+    {
+      "id": "fao-pakistan",
+      "tier": 3,
+      "label": "FAO includes Pakistan in 2027 emergency appeal",
+      "region": "South Asia",
+      "event_location": "Rome, Italy",
+      "event_timezone": "Europe/Rome",
+      "event_local_datetime": "2026-12-04T12:30:00+01:00",
+      "event_utc_datetime": "2026-12-04T11:30:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 41.9,
+      "lon": 12.5,
+      "first_reported": "Dawn (Islamabad), Dec 4: the Food and Agriculture Organization of the United Nations has included Pakistan in its second annual Global Emergency and Resilience Appeal, for 2027, launched on Friday 4 Dec at a side event of the FAO Council's 182nd session in Rome, seeking funds to protect and restore food production, sustain livelihoods and reduce humanitarian needs; the regional breakdown seeks $490 million for Asia and the Pacific. 12:30 is the launch time on the FAO Council side-events programme.",
+      "primary_basis": "FAO Council CL 182 side-events programme (appeal launch listed Friday 4 Dec, 12:30-14:00, primary); Dawn report via Take News.",
+      "sources": [
+        "https://www.fao.org/governing-bodies/council/cl-182/side-events/en",
+        "https://take.news/news/a673c3046019-fao-adds-pakistan-to-its-global-emergency-and-resilience-appeal/"
+      ],
+      "source_dates": {
+        "https://www.fao.org/governing-bodies/council/cl-182/side-events/en": "2026-12-04",
+        "https://take.news/news/a673c3046019-fao-adds-pakistan-to-its-global-emergency-and-resilience-appeal/": "2026-12-05"
+      }
+    }
+  ],
+  "removed_stories": [
+    {
+      "id": "sharif-offer",
+      "tier": 3,
+      "label": "Pakistan PM offers Islamabad as Iran-US talks host",
+      "region": "South Asia",
+      "event_location": "Tehran, Iran",
+      "event_timezone": "Asia/Tehran",
+      "event_local_datetime": "2026-12-04T14:30:00+03:30",
+      "event_utc_datetime": "2026-12-04T11:00:00Z",
+      "reported_date": "2026-12-04",
+      "lat": 35.69,
+      "lon": 51.39,
+      "first_reported": "Reuters, Dec 4: Prime Minister Shehbaz Sharif, addressing the 18th ECO summit in Tehran on Friday 4 Dec, renewed Pakistan's offer to mediate between Iran and the United States, inviting both countries to come to Islamabad for talks and saying Pakistan would be glad to host and help lead the discussion to a positive, conclusive outcome. 14:30 is a proxy for the summit address.",
+      "primary_basis": "Reuters 4 Dec; The News International, Tehran dateline Dec 4.",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/pakistan-pm-offers-host-iran-us-talks-islamabad-2026-12-04/",
+        "https://www.thenews.pk/print/1452550-shehbaz-invites-us-iran-to-islamabad-for-talks"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/asia-pacific/pakistan-pm-offers-host-iran-us-talks-islamabad-2026-12-04/": "2026-12-04",
+        "https://www.thenews.pk/print/1452550-shehbaz-invites-us-iran-to-islamabad-for-talks": "2026-12-04"
+      },
+      "removed": true,
+      "removal_verdict": "REMOVE - Claude checker pass, 5 Dec 2026",
+      "removal_reason": "REMOVE - Claude checker pass, 5 Dec 2026 (delivered 22:13 WIB), index No. 36: duplicate of the ECO summit speech. Sharif's offer to host Iran-US talks in Islamabad was made in his address to the 18th ECO summit in Tehran, which the illustrated eco-summit story (card No. 6) already covers, including the offer itself."
+    },
+    {
+      "id": "mozambique-debt",
+      "tier": 3,
+      "label": "Mozambique says Paris Club debt talks at advanced stage",
+      "region": "Africa",
+      "event_location": "Maputo, Mozambique",
+      "event_timezone": "Africa/Maputo",
+      "event_local_datetime": "2026-12-04T15:37:56+02:00",
+      "event_utc_datetime": "2026-12-04T13:37:56Z",
+      "reported_date": "2026-12-04",
+      "lat": -25.97,
+      "lon": 32.58,
+      "first_reported": "Reuters (Maputo), Dec 4: Mozambique said its debt relief negotiations with bilateral creditors, particularly members of the Paris Club, are at an advanced stage, as part of efforts to free up more funds for social spending and ease its heavy debt burden; the finance ministry said savings from relief would be channelled into social programmes with oversight from independent institutions such as UNICEF. 15:37 is the Reuters publication stamp in Maputo time.",
+      "primary_basis": "Reuters, Maputo dateline Dec 4; CNBC Africa (Reuters), Dec 4.",
+      "sources": [
+        "https://www.reuters.com/world/africa/mozambique-says-debt-relief-talks-with-paris-club-creditors-an-advanced-stage-2026-12-04/",
+        "https://www.cnbc.africa/2026/mozambique-says-debt-relief-talks-with-paris-club-creditors-at-an-advanced-stage"
+      ],
+      "source_dates": {
+        "https://www.reuters.com/world/africa/mozambique-says-debt-relief-talks-with-paris-club-creditors-an-advanced-stage-2026-12-04/": "2026-12-04",
+        "https://www.cnbc.africa/2026/mozambique-says-debt-relief-talks-with-paris-club-creditors-at-an-advanced-stage": "2026-12-04"
+      },
+      "removed": true,
+      "removal_verdict": "REMOVE - Claude checker pass, 5 Dec 2026",
+      "removal_reason": "REMOVE - Claude checker pass, 5 Dec 2026 (delivered 22:13 WIB), index No. 43: anchor failed. The finance ministry statement was already public on 3 Dec (Bloomberg covered it 3 Dec 18:33 UTC); the 4 Dec Reuters item was a repeat. Checker rule: a public-disclosure anchor is valid only if the first public report is 4 Dec."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "id": "ebola-6000",
+      "candidate": "DR Congo Ebola deaths pass 6,000",
+      "verdict": "OUT",
+      "reason": "The 6,025-death milestone rests on Health Ministry figures published 29 Nov (Al Jazeera, 29 Nov); the WHO Disease Outbreak News page carries data as of 2 Dec. No 4 Dec anchor: the crossing was reported in late November.",
+      "sources_checked": [
+        "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+      ]
+    },
+    {
+      "id": "ghana-limits",
+      "candidate": "Bank of Ghana cuts transaction limits after cyberattacks",
+      "verdict": "OUT",
+      "reason": "The limits were imposed by the Bank of Ghana press release of 29 Nov 2026; Dec 4 coverage is follow-up only. Anchor is 29 Nov, not 4 Dec.",
+      "sources_checked": [
+        "https://dig.watch/updates/ghana-restricts-digital-transactions-cyberattacks",
+        "https://nextcurrency.news/news/bank-of-ghana-cyber-attacks-cuts-mobile-money-bank-transaction-limits"
+      ]
+    },
+    {
+      "id": "senegal-committee",
+      "candidate": "Senegal official creditors form a committee",
+      "verdict": "OUT",
+      "reason": "Reuters reported on 2 Dec that the committee was formed the previous week (late November). No 4 Dec anchor.",
+      "sources_checked": [
+        "https://www.threads.com/@rafiqraji/post/Dge_XSaDb_F"
+      ]
+    },
+    {
+      "id": "brazil-airline-credit",
+      "candidate": "Brazil unveils airline aid with up to R$3 billion credit",
+      "verdict": "OUT",
+      "reason": "Reuters dateline Sao Paulo, Dec 3: President Lula signed the executive order on Thursday 3 Dec. Dec 4 items are next-day coverage of a 3 Dec signing.",
+      "sources_checked": [
+        "https://dailyfoxnews.com/news/98896/brazil-unveils-airline-aid-package-with-up-to-540-million-in-financing",
+        "https://latinfinance.com/daily-brief/2026/12/04/brazil-grants-more-funding-for-airlines/"
+      ]
+    },
+    {
+      "id": "thailand-mall-shooting",
+      "candidate": "Gunman kills pregnant woman in Suphan Buri mall, Thailand",
+      "verdict": "OUT",
+      "reason": "The shooting happened on Thursday afternoon 3 Dec (CNA/AFP, Dec 3; Wikipedia's 2026 in Thailand lists 3 December). Dec 4 coverage is the funeral and aftermath.",
+      "sources_checked": [
+        "https://en.wikipedia.org/wiki/2026_in_Thailand",
+        "https://www.thenortherncurrent.com/gunman-kills-pregnant-woman-wounds-child-in-thailand-mall-shooting-e42ed758"
+      ]
+    },
+    {
+      "id": "kenya-inflation",
+      "candidate": "Kenya inflation rises to 7.6% in November",
+      "verdict": "OUT",
+      "reason": "The KNBS November CPI report was released on Monday 30 Nov (Reuters dateline Nov 30). The CBK bulletin of 4 Dec only explains the already-released figure.",
+      "sources_checked": [
+        "https://www.knbs.or.ke/reports/consumer-price-indices-and-inflation-rates-november-2026/",
+        "https://www.cnbc.africa/2026/kenya-inflation-breaches-top-of-governments-target-band-in-november"
+      ]
+    },
+    {
+      "id": "luvungi-capture",
+      "candidate": "Kabila-led FRN rebels seize Luvungi, South Kivu",
+      "verdict": "OUT",
+      "reason": "Luvungi was captured on Monday 30 Nov (Reuters, Kinshasa dateline Dec 1; AP via Burundi Times). Fighting updates on 2-4 Dec do not move the anchor.",
+      "sources_checked": [
+        "https://defencemena.com/frn-luvungi-south-kivu-uvira-sange-fardc-kabila/",
+        "https://dailyfoxnews.com/news/84425/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains"
+      ]
+    },
+    {
+      "id": "algae-species",
+      "candidate": "Four new coralline algae species off Tanegashima",
+      "verdict": "OUT",
+      "reason": "The study was published in the Journal of Phycology on 13 May 2026 (DOI 10.1111/jpy.70176; Hiroshima University release). A 4 Dec article re-reports a May paper; the anchor is May 2026, far outside the edition.",
+      "sources_checked": [
+        "https://www.hiroshima-u.ac.jp/en/news/97566",
+        "https://onlinelibrary.wiley.com/doi/10.1111/jpy.70176?cookieSet=1"
+      ]
+    },
+    {
+      "id": "chess-game6",
+      "candidate": "Sindarov beats Gukesh in game 6, leads 4-2",
+      "verdict": "OUT",
+      "reason": "Game 6 was played on Monday 30 Nov in Geneva (Chess.com/FIDE reports). An Indian current-affairs digest misdated it to 4 Dec; game 9 (4 Dec) is used instead.",
+      "sources_checked": [
+        "https://www.ferz.co/blog/gukesh-vs-sindarov-game-6",
+        "https://chessitup.com/live/world-championship/game-6"
+      ]
+    },
+    {
+      "id": "chiefs-rams-tnf",
+      "candidate": "Chiefs beat Rams 17-10 in Thursday Night Football",
+      "verdict": "OUT",
+      "reason": "Thursday Night Football kicked off on Thursday evening 3 Dec local time in Inglewood, California; the local date at the event location is 3 Dec, not 4 Dec.",
+      "sources_checked": []
+    },
+    {
+      "id": "bennu-phosphorus",
+      "candidate": "Phosphorus-bearing molecules found in asteroid Bennu samples",
+      "verdict": "OUT",
+      "reason": "The Nature paper was published on 2 Dec; 4 Dec explainers re-report it. Anchor is 2 Dec, not 4 Dec.",
+      "sources_checked": []
+    },
+    {
+      "id": "selangor-floods",
+      "candidate": "Flash floods strand pupils in Setia Alam, Selangor",
+      "verdict": "OUT",
+      "reason": "The flash floods hit Shah Alam and Setia Alam on Tuesday 1 Dec (79mm of rain in one hour). The 4 Dec items are situation updates on evacuee numbers, not a 4 Dec event.",
+      "sources_checked": [
+        "https://mediaselangor.com/en/2026/12/410878",
+        "https://www.edgeprop.my/content/1918632/putrajaya-speed-klang-valley-river-dredging-after-flash-floods"
+      ]
+    },
+    {
+      "id": "kenya-oil-start",
+      "candidate": "Kenya begins commercial oil production",
+      "verdict": "OUT",
+      "reason": "Production began on Wednesday 2 Dec per the Dec 4 Africa brief's own wording; the anchor is 2 Dec, not 4 Dec.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-02-us-jobs",
+      "candidate": "User list #2: US economy unexpectedly loses 6,000 jobs in November, unemployment 4.0%",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story us-jobs (BLS release 4 Dec, payrolls -6,000, unemployment 4.0 percent). Same release, not a new story.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-03-us-stocks",
+      "candidate": "User list #3: US stocks plunge, Nasdaq 100 -2.6%, S&P 500 -1.5%, Nvidia delay blamed",
+      "verdict": "OUT",
+      "reason": "Same event as the locked story us-stocks: the same Friday 4 Dec closing session (S&P 500 -1.47 percent, Nasdaq Composite -2.37 percent, Nvidia -7.81 percent). The list item frames the cause as a reported Nvidia results delay; the locked story records the same session. Not a new story.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-12-idf-syria",
+      "candidate": "User list #12: Israel kills six near the Syria buffer zone",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story idf-golan-clash (IDF said it killed six armed men near Abidin, southern Syria, 4 Dec). Same incident.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-17-lagarde",
+      "candidate": "User list #17: WEF board unanimously picks Christine Lagarde as chair",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story lagarde-wef-chair. Same announcement.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-24-madagascar",
+      "candidate": "User list #24: Madagascar issues international arrest warrants for Rajoelina and Ntsay",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story madagascar-warrant. Same warrants, announced 4 Dec.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-25-yoon-appeal",
+      "candidate": "User list #25: Seoul appeals court cuts ex-president Yoon's drone-case sentence from 30 to 23 years",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story yoon-drone-sentence (Seoul High Court ruling 4 Dec cutting the sentence from 30 to 23 years). Same ruling, not a separate one.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-42-papua-toll",
+      "candidate": "User list #42: Police raise Papua unrest toll to at least 62 dead, over 11,000 displaced",
+      "verdict": "OUT",
+      "reason": "Duplicate: this is the locked story papua-riots-toll. The figures were checked against our record and they agree: our SOURCES.md entry already records at least 62 killed and more than 11,000 displaced, announced 4 Dec in Jayapura. No accuracy update is needed.",
+      "sources_checked": []
+    },
+    {
+      "id": "ardi-19-miliband",
+      "candidate": "User list #19: UK foreign secretary Miliband calls the Macron-Burnham transcript fabricated",
+      "verdict": "OUT",
+      "reason": "Not a distinct event: Miliband's Friday statement in Paris is the British reaction inside the same affair as the locked story macron-transcript (Russia summoning the UK and French envoys over the disputed transcript, with both ambassadors at the foreign ministry on Friday). Including it would double-count one affair.",
+      "sources_checked": [
+        "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl?cid=external-feeds_iluminar_meta",
+        "https://www.reflector.com/news/national/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake/article_73f3c481-56d4-5e17-a984-f9436aa2b890.html"
+      ]
+    },
+    {
+      "id": "ardi-11-lebanon-grenade",
+      "candidate": "User list #11: Grenade and gun attack wounds three Lebanese soldiers near Hezbollah protests by Beirut airport",
+      "verdict": "OUT",
+      "reason": "The detailed reporting of the army's own statement puts the attack on Thursday night 3 Dec, confirmed by the army on Friday 4 Dec (Magna Bureau; the Boston Report); wire-style rewrites that call it Friday's attack conflict with that. The event's local date is 3 Dec, and it also belongs to the same protest cluster as the locked story lebanon-protests. Ruled out on both grounds.",
+      "sources_checked": [
+        "https://magnabureau.space/article-grenade-attack-injures-lebanese-soldiers-hezbollah",
+        "https://understandingwar.org/research/middle-east/iran-update-december-4-2026/"
+      ]
+    }
+  ]
+}
