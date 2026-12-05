@@ -1,5 +1,11 @@
 # The World in One Page: 18 dated stories, 8 regions
 
+![make.fun bounty](https://make.fun/badge/news-image-20261204.svg)
+![rank](https://make.fun/badge/news-image-20261204/CodingRangga22/rank.svg)
+![reward](https://make.fun/badge/news-image-20261204/CodingRangga22/reward.svg)
+
+Bounty: [Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204) on make.fun.
+
 A single 1024x1024 newspaper-style image that sums up the world news of Friday, 4 December 2026.
 
 ## Contents
