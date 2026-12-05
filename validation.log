@@ -1,0 +1,78 @@
+NEWS-IMAGE-20261204 VALIDATION LOG
+Edition date: 2026-12-04 (local date at event location decides)
+UTC window: 2026-12-03T10:00:00+00:00 to 2026-12-05T12:00:00+00:00
+Stories checked: 43
+CLEAR: 43 | FLAGGED (needs_human_check): 0 | OUT: 0
+
+FLAGGED STORIES (needs_human_check):
+(none)
+
+PER STORY:
+[CLEAR] sarov-blast - local date 2026-12-04 in Europe/Moscow, UTC stamp 2026-12-04T06:01:00Z inside window, reported 2026-12-04
+[CLEAR] us-jobs - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T13:30:00Z inside window, reported 2026-12-04
+[CLEAR] yoon-drone-sentence - local date 2026-12-04 in Asia/Seoul, UTC stamp 2026-12-04T07:03:00Z inside window, reported 2026-12-04
+[CLEAR] paris-shadow-fleet - local date 2026-12-04 in Europe/Paris, UTC stamp 2026-12-04T09:00:00Z inside window, reported 2026-12-04
+[CLEAR] lebanon-protests - local date 2026-12-04 in Asia/Beirut, UTC stamp 2026-12-04T10:00:00Z inside window, reported 2026-12-04
+[CLEAR] eco-summit - local date 2026-12-04 in Asia/Tehran, UTC stamp 2026-12-04T06:30:00Z inside window, reported 2026-12-04
+[CLEAR] us-solar-tariffs - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T05:01:00Z inside window, reported 2026-12-04
+[CLEAR] nsw-logging - local date 2026-12-04 in Australia/Sydney, UTC stamp 2026-12-03T18:00:00Z inside window, reported 2026-12-04
+[CLEAR] japan-marriage - local date 2026-12-04 in Asia/Tokyo, UTC stamp 2026-12-04T04:04:27Z inside window, reported 2026-12-04
+[CLEAR] hormuz-mines - local date 2026-12-04 in Asia/Tehran, UTC stamp 2026-12-04T10:17:44Z inside window, reported 2026-12-04
+[CLEAR] macron-transcript - local date 2026-12-04 in Europe/Moscow, UTC stamp 2026-12-04T07:00:00Z inside window, reported 2026-12-04
+[CLEAR] pakistan-polio - local date 2026-12-04 in Asia/Karachi, UTC stamp 2026-12-04T13:52:00Z inside window, reported 2026-12-04
+[CLEAR] idf-golan-clash - local date 2026-12-04 in Asia/Damascus, UTC stamp 2026-12-04T14:37:13Z inside window, reported 2026-12-04
+[CLEAR] colombia-arrests - local date 2026-12-04 in America/Bogota, UTC stamp 2026-12-04T11:00:00Z inside window, reported 2026-12-04
+[CLEAR] tsmc-100bn - local date 2026-12-04 in America/Phoenix, UTC stamp 2026-12-04T20:05:54Z inside window, reported 2026-12-04
+[CLEAR] lagarde-wef-chair - local date 2026-12-04 in Europe/Zurich, UTC stamp 2026-12-04T17:39:14Z inside window, reported 2026-12-04
+[CLEAR] madagascar-warrant - local date 2026-12-04 in Indian/Antananarivo, UTC stamp 2026-12-04T17:44:36Z inside window, reported 2026-12-04
+[CLEAR] papua-riots-toll - local date 2026-12-04 in Asia/Jayapura, UTC stamp 2026-12-04T04:50:00Z inside window, reported 2026-12-04
+[CLEAR] netanyahu-inquiry - local date 2026-12-04 in Asia/Jerusalem, UTC stamp 2026-12-04T13:40:00Z inside window, reported 2026-12-04
+[CLEAR] bolton-sentencing - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T19:33:00Z inside window, reported 2026-12-04
+[CLEAR] woolworths-breach - local date 2026-12-04 in Australia/Sydney, UTC stamp 2026-12-03T22:00:00Z inside window, reported 2026-12-04
+[CLEAR] sadr-tahrir - local date 2026-12-04 in Asia/Baghdad, UTC stamp 2026-12-04T09:00:00Z inside window, reported 2026-12-04
+[CLEAR] f16-hormuz - local date 2026-12-04 in Asia/Muscat, UTC stamp 2026-12-04T11:00:00Z inside window, reported 2026-12-04
+[CLEAR] duterte-testifies - local date 2026-12-04 in Asia/Manila, UTC stamp 2026-12-04T02:16:00Z inside window, reported 2026-12-04
+[CLEAR] tunisia-boat - local date 2026-12-04 in Africa/Tunis, UTC stamp 2026-12-04T19:30:00Z inside window, reported 2026-12-04
+[CLEAR] emylee-thai-return - local date 2026-12-04 in America/Chicago, UTC stamp 2026-12-04T18:00:00Z inside window, reported 2026-12-04
+[CLEAR] nizhny-drones - local date 2026-12-04 in Europe/Moscow, UTC stamp 2026-12-04T00:00:00Z inside window, reported 2026-12-04
+[CLEAR] cdc-uninsured - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T15:00:00Z inside window, reported 2026-12-04
+[CLEAR] uzbekistan-party - local date 2026-12-04 in Asia/Tashkent, UTC stamp 2026-12-04T10:00:00Z inside window, reported 2026-12-04
+[CLEAR] oecd-forecast - local date 2026-12-04 in Europe/Paris, UTC stamp 2026-12-04T10:00:00Z inside window, reported 2026-12-04
+[CLEAR] korea-exports - local date 2026-12-04 in Asia/Seoul, UTC stamp 2026-12-04T01:00:00Z inside window, reported 2026-12-04
+[CLEAR] germany-artifacts - local date 2026-12-04 in Europe/Berlin, UTC stamp 2026-12-04T16:56:00Z inside window, reported 2026-12-04
+[CLEAR] us-stocks - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T21:00:00Z inside window, reported 2026-12-04
+[CLEAR] aceh-gam - local date 2026-12-04 in Asia/Jakarta, UTC stamp 2026-12-04T02:00:00Z inside window, reported 2026-12-04
+[CLEAR] hawks-76ers - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-05T00:30:00Z inside window, reported 2026-12-04
+[CLEAR] solidigm - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T14:00:00Z inside window, reported 2026-12-04
+[CLEAR] japan-rice - local date 2026-12-04 in Asia/Tokyo, UTC stamp 2026-12-04T05:00:00Z inside window, reported 2026-12-04
+[CLEAR] falcon9-launch - local date 2026-12-04 in America/New_York, UTC stamp 2026-12-04T12:55:00Z inside window, reported 2026-12-04
+[CLEAR] bertrand-cyclone - local date 2026-12-04 in Asia/Jakarta, UTC stamp 2026-12-03T18:00:00Z inside window, reported 2026-12-04
+[CLEAR] spurs-mavericks - local date 2026-12-04 in America/Chicago, UTC stamp 2026-12-05T03:45:00Z inside window, reported 2026-12-04
+[CLEAR] brazil-trade - local date 2026-12-04 in America/Sao_Paulo, UTC stamp 2026-12-04T18:42:06Z inside window, reported 2026-12-04
+[CLEAR] bendigo-ophir - local date 2026-12-04 in Pacific/Auckland, UTC stamp 2026-12-04T06:00:00Z inside window, reported 2026-12-04
+[CLEAR] fao-pakistan - local date 2026-12-04 in Europe/Rome, UTC stamp 2026-12-04T11:30:00Z inside window, reported 2026-12-04
+
+REJECTED CANDIDATES (OUT - researched for this edition, not in the stories list):
+[OUT] ebola-6000 - The 6,025-death milestone rests on Health Ministry figures published 29 Nov (Al Jazeera, 29 Nov); the WHO Disease Outbreak News page carries data as of 2 Dec. No 4 Dec anchor: the crossing was reported in late November.
+[OUT] ghana-limits - The limits were imposed by the Bank of Ghana press release of 29 Nov 2026; Dec 4 coverage is follow-up only. Anchor is 29 Nov, not 4 Dec.
+[OUT] senegal-committee - Reuters reported on 2 Dec that the committee was formed the previous week (late November). No 4 Dec anchor.
+[OUT] brazil-airline-credit - Reuters dateline Sao Paulo, Dec 3: President Lula signed the executive order on Thursday 3 Dec. Dec 4 items are next-day coverage of a 3 Dec signing.
+[OUT] thailand-mall-shooting - The shooting happened on Thursday afternoon 3 Dec (CNA/AFP, Dec 3; Wikipedia's 2026 in Thailand lists 3 December). Dec 4 coverage is the funeral and aftermath.
+[OUT] kenya-inflation - The KNBS November CPI report was released on Monday 30 Nov (Reuters dateline Nov 30). The CBK bulletin of 4 Dec only explains the already-released figure.
+[OUT] luvungi-capture - Luvungi was captured on Monday 30 Nov (Reuters, Kinshasa dateline Dec 1; AP via Burundi Times). Fighting updates on 2-4 Dec do not move the anchor.
+[OUT] algae-species - The study was published in the Journal of Phycology on 13 May 2026 (DOI 10.1111/jpy.70176; Hiroshima University release). A 4 Dec article re-reports a May paper; the anchor is May 2026, far outside the edition.
+[OUT] chess-game6 - Game 6 was played on Monday 30 Nov in Geneva (Chess.com/FIDE reports). An Indian current-affairs digest misdated it to 4 Dec; game 9 (4 Dec) is used instead.
+[OUT] chiefs-rams-tnf - Thursday Night Football kicked off on Thursday evening 3 Dec local time in Inglewood, California; the local date at the event location is 3 Dec, not 4 Dec.
+[OUT] bennu-phosphorus - The Nature paper was published on 2 Dec; 4 Dec explainers re-report it. Anchor is 2 Dec, not 4 Dec.
+[OUT] selangor-floods - The flash floods hit Shah Alam and Setia Alam on Tuesday 1 Dec (79mm of rain in one hour). The 4 Dec items are situation updates on evacuee numbers, not a 4 Dec event.
+[OUT] kenya-oil-start - Production began on Wednesday 2 Dec per the Dec 4 Africa brief's own wording; the anchor is 2 Dec, not 4 Dec.
+[OUT] ardi-02-us-jobs - Duplicate: this is the locked story us-jobs (BLS release 4 Dec, payrolls -6,000, unemployment 4.0 percent). Same release, not a new story.
+[OUT] ardi-03-us-stocks - Same event as the locked story us-stocks: the same Friday 4 Dec closing session (S&P 500 -1.47 percent, Nasdaq Composite -2.37 percent, Nvidia -7.81 percent). The list item frames the cause as a reported Nvidia results delay; the locked story records the same session. Not a new story.
+[OUT] ardi-12-idf-syria - Duplicate: this is the locked story idf-golan-clash (IDF said it killed six armed men near Abidin, southern Syria, 4 Dec). Same incident.
+[OUT] ardi-17-lagarde - Duplicate: this is the locked story lagarde-wef-chair. Same announcement.
+[OUT] ardi-24-madagascar - Duplicate: this is the locked story madagascar-warrant. Same warrants, announced 4 Dec.
+[OUT] ardi-25-yoon-appeal - Duplicate: this is the locked story yoon-drone-sentence (Seoul High Court ruling 4 Dec cutting the sentence from 30 to 23 years). Same ruling, not a separate one.
+[OUT] ardi-42-papua-toll - Duplicate: this is the locked story papua-riots-toll. The figures were checked against our record and they agree: our SOURCES.md entry already records at least 62 killed and more than 11,000 displaced, announced 4 Dec in Jayapura. No accuracy update is needed.
+[OUT] ardi-19-miliband - Not a distinct event: Miliband's Friday statement in Paris is the British reaction inside the same affair as the locked story macron-transcript (Russia summoning the UK and French envoys over the disputed transcript, with both ambassadors at the foreign ministry on Friday). Including it would double-count one affair.
+[OUT] ardi-11-lebanon-grenade - The detailed reporting of the army's own statement puts the attack on Thursday night 3 Dec, confirmed by the army on Friday 4 Dec (Magna Bureau; the Boston Report); wire-style rewrites that call it Friday's attack conflict with that. The event's local date is 3 Dec, and it also belongs to the same protest cluster as the locked story lebanon-protests. Ruled out on both grounds.
+OUTPUT: entry.png 1024x1024, 101270 bytes, 256-colour palette
